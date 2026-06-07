@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Store</title>
+
+    <!-- tailwind -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-gray-50">
+
+    <!-- Navbar -->
+    <header class="bg-white shadow-sm">
+
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+
+            <h1 class="text-3xl font-bold">LUMINA</h1>
+
+            <!-- Desktop Menu -->
+            <nav class="hidden md:flex gap-6 text-gray-600">
+                <a href="#">Shop All</a>
+                <a href="#">New Arrivals</a>
+                <a href="#">Collections</a>
+                <a href="#">About</a>
+            </nav>
+
+            <!-- Right Side -->
+            <div class="flex items-center gap-4">
+
+                <button class="hidden md:block">🔍</button>
+                <button class="hidden md:block">👤</button>
+                <button class="hidden md:block">🛒</button>
+
+                <!-- Hamburger -->
+                <button id="menuBtn" class="md:hidden text-2xl">
+                    ☰
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-white border-t">
+
+            <nav class="flex flex-col p-4 gap-4 text-gray-700">
+
+                <a href="#">Shop All</a>
+                <a href="#">New Arrivals</a>
+                <a href="#">Collections</a>
+                <a href="#">About</a>
+
+                <hr>
+
+                <a href="#">Search</a>
+                <a href="#">Profile</a>
+                <a href="#">Cart</a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container mx-auto px-6">
+
+            <div class="hero-content">
+
+                <div>
+                    <h5 class="HtextColor">EDITORIAL COLLECTION 2024</h5>
+                    <h2 class="text-4xl md:text-6xl font-bold mb-4 HtextColor2">
+                        Experience the <br> Art of Living
+                    </h2>
+
+                    <p class="text-gray-600 mb-6">
+                        Curated tech essentials designed for those who appreciate <br>
+                        the intersection of high performance and minimalist <br>
+                        aesthetics.
+                    </p>
+
+                    <div class="flex gap-4">
+                        <button class="primary-btn">
+                            Shop Collection
+                        </button>
+
+                        <button class="secondary-btn">
+                            Explore More
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Products -->
+    <section class="py-16">
+        <div class="container mx-auto px-6">
+
+            <div class="flex justify-between mb-8">
+                <div>
+                    <h2 class="text-2xl font-bold">Signature Essentials</h2>
+                    <p>Precision engineered for the modern home.</p>
+                </div>
+
+                <div>
+                    <a href="#" class="font-medium">View All Products</a>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                <div class="product-card">
+                    <img src="./src/img/product1.png" alt="">
+                    <h6 class="text-gray-400">AUDIO</h6>
+                    <h3>Aura Noise Cancelling <br> Headphones</h3>
+                    <p>$349.00</p>
+                </div>
+
+                <div class="product-card">
+                    <img src="./src/img/product2.png" alt="">
+                    <h6 class="text-gray-400">WEARABLES</h6>
+                    <h3>Core Horizon Smartwatch</h3>
+                    <p>$299.00</p>
+                </div>
+
+                <div class="product-card">
+                    <img src="./src/img/product3.png" alt="">
+                    <h6 class="text-gray-400">HOME TECH</h6>
+                    <h3>Omni Surround Speaker</h3>
+                    <p>$149.00</p>
+                </div>
+
+                <div class="product-card">
+                    <img src="./src/img/produc4.png" alt="">
+                    <h6 class="text-gray-400">CREATIVE</h6>
+                    <h3>Vertex Pro Tablet</h3>
+                    <p>$799.00</p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Promotion -->
+    <section class="bg-slate-900 text-white py-16">
+        <div class="container mx-auto px-6">
+
+            <div class="grid md:grid-cols-2 gap-10 items-center">
+
+                <div>
+                    <h1 class="text-4xl font-bold mb-4">
+                        Winter <br>Essentials
+                    </h1>
+
+                    <p class="mb-6 text-gray-400">
+                        Our curated winter collection features high-performance <br>
+                        materials designed to withstand the elements without <br>
+                        compromising on style. Discover seasonal exclusives at <br>
+                        significant reductions.
+                    </p>
+
+                    <div class="grid md:grid-cols-2 items-center">
+                        <div>
+                            <h1 class="text-emerald-900">50%</h1>
+                            <p>Reduction</p>
+                        </div>
+
+                        <div>
+                            <h1>LTD</h1>
+                            <p>Avaiablity</p>
+                        </div>
+
+                    </div>
+
+                    <button class="primary-btn">
+                        Shop The Sale
+                    </button>
+                </div>
+
+                <div id="promotionBg">
+                    <img src="./src/img/promotionBG.png" alt="Shoes" class="rounded-lg">
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+
+            <div class="grid md:grid-cols-3 gap-8 text-center">
+
+                <div>
+                    <img src="./src/icon/icon1.png" alt="">
+                    <h3 class="font-semibold mb-2">
+                        Free Global Shipping
+                    </h3>
+                    <p>Fast delivery on eligible orders.</p>
+                </div>
+
+                <div>
+                    <img src="./src/icon/icon2.png" alt="">
+                    <h3 class="font-semibold mb-2">
+                        30 Day Returns
+                    </h3>
+                    <p>Simple and easy return process.</p>
+                </div>
+
+                <div>
+                    <img src="./src/icon/icon3.png" alt="">
+                    <h3 class="font-semibold mb-2">
+                        Secure Checkout
+                    </h3>
+                    <p>Safe payment and customer protection.</p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Testimonial -->
+    <section class="py-20 bg-gray-100">
+
+        <div class="container mx-auto px-6">
+
+            <div class="max-w-3xl mx-auto bg-white p-10 rounded-lg shadow">
+
+                <h2 class="text-center text-xl font-semibold mb-6">
+                    The Collective Experience
+                </h2>
+
+                <p class="text-center text-lg italic">
+                    "Lumina doesn't just sell electronics; they sell a lifestyle.
+                    The quality and design are exceptional."
+                </p>
+
+                <p class="text-center mt-4 font-medium">
+                    Marcus Thorne
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+
+        <div class="container mx-auto px-6">
+
+            <div class="newsletter-box">
+
+                <h2 class="text-3xl font-bold mb-4">
+                    Join the Lumina Collective
+                </h2>
+
+                <p class="mb-6">
+                    Subscribe for updates and exclusive offers.
+                </p>
+
+                <form class="flex flex-col md:flex-row gap-4">
+
+                    <input type="email" placeholder="Enter your email" class="p-3 rounded text-black flex-1">
+
+                    <button class="bg-white text-black px-6 py-3 rounded">
+                        Subscribe
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white py-12">
+
+        <div class="container mx-auto px-6">
+
+            <div class="grid md:grid-cols-4 gap-8">
+
+                <div>
+                    <h2 class="text-3xl font-bold mb-3">
+                        LUMINA
+                    </h2>
+
+                    <p>
+                        Creating premium lifestyle experiences.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="font-semibold mb-3">
+                        Collections
+                    </h3>
+
+                    <ul>
+                        <li>Shop All</li>
+                        <li>New Arrivals</li>
+                        <li>Sustainability</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="font-semibold mb-3">
+                        Support
+                    </h3>
+
+                    <ul>
+                        <li>Contact</li>
+                        <li>Shipping</li>
+                        <li>Privacy Policy</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="font-semibold mb-3">
+                        Newsletter
+                    </h3>
+
+                    <input type="email" placeholder="Email Address" class="border p-2 w-full">
+                </div>
+
+            </div>
+
+        </div>
+    </footer>
+
+
+    <script>
+
+        const menuBtn = document.getElementById("menuBtn");
+        const mobileMenu = document.getElementById("mobileMenu");
+
+        menuBtn.addEventListener("click", () => {
+            mobileMenu.classList.toggle("hidden");
+        });
+
+    </script>
+
+</body>
+
+</html>
